@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0666be">
+  <meta name="description" content="Consulte o catálogo e simule uma proposta de locação de veículos para a sua próxima viagem.">
+  <title>Locadora Inteligente | Consultor de locação</title>
+  <link rel="icon" href="/marca/logo">
+  <link rel="stylesheet" href="/static/style.css">
+  <script defer src="/static/chat.js"></script>
+</head>
+<body>
+  <svg class="symbol-library" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="icon-spark" viewBox="0 0 24 24"><path d="M12 2c1.6 6.1 3.9 8.4 10 10-6.1 1.6-8.4 3.9-10 10C10.4 15.9 8.1 13.6 2 12 8.1 10.4 10.4 8.1 12 2Z" /></symbol>
+    <symbol id="icon-car" viewBox="0 0 24 24"><path d="m5 10 1.8-4.1A1.5 1.5 0 0 1 8.2 5h7.6a1.5 1.5 0 0 1 1.4.9L19 10M5 10h14a2 2 0 0 1 2 2v5H3v-5a2 2 0 0 1 2-2Zm0 7v2m14-2v2M7 13.5h1.5m7 0H17" /></symbol>
+    <symbol id="icon-send" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6" /></symbol>
+    <symbol id="icon-reset" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2.5 7m-2.5-7V5m0 6h6" /></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5" /></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6" /></symbol>
+  </svg>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/" aria-label="Locadora Inteligente — início">
+        <img id="brand-logo" src="/marca/logo" alt="" width="149" height="50">
+        <span id="brand-fallback" hidden>Locadora Inteligente</span>
+      </a>
+      <span class="top-separator"></span>
+      <span class="top-caption">Consultor de locação</span>
+      <span class="environment"><span></span> Ambiente demonstrativo</span>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero" aria-labelledby="main-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><svg><use href="#icon-spark"></use></svg> LOCADORA INTELIGENTE</p>
+        <h1 id="main-title">O veículo certo para<br class="desktop-break"> a sua próxima viagem.</h1>
+        <p>Conte como será o seu trajeto. Nosso consultor recomenda grupos e compara os valores da locação para o seu cenário.</p>
+      </div>
+      <svg class="hero-art" viewBox="0 0 480 262" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="car-glow" x1="122" y1="96" x2="397" y2="200" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#caf9ff"/><stop offset="1" stop-color="#4bc5ff"/>
+          </linearGradient>
+          <pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse">
+            <path d="M27 0H0V27" stroke="#c5eaff" stroke-opacity=".13"/>
+          </pattern>
+        </defs>
+        <path d="M55 0h425v262H55z" fill="url(#grid)"/>
+        <circle cx="293" cy="127" r="118" stroke="#f4fbff" stroke-opacity=".17"/>
+        <circle cx="293" cy="127" r="92" stroke="#f4fbff" stroke-opacity=".17" stroke-dasharray="3 7"/>
+        <path d="M38 211h411M76 223h310M51 92h49m307 32h47M383 54h57" stroke="#90d5ff" stroke-opacity=".44"/>
+        <g class="car-outline" stroke="url(#car-glow)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M117 185 103 181l-3-19 8-20 62-14 40-30c10-8 32-11 60-10l53 2c16 1 30 6 43 15l37 33 23 14 5 22-14 12h-29m-36 0H171m-40 0h-14"/>
+          <path d="m180 129 38-25c9-6 30-7 54-7l57 4c11 1 24 7 30 13l15 19-194-4Zm95-30-13 30m66-28 15 31M182 140l179 5m-181 31 160 1m-118-30h17m65 2h17m-209 2 25-5-13 12-19 3m281-18 17 10 17 3m-308 20h15m269 0h17"/>
+          <circle cx="151" cy="185" r="21"/><circle cx="151" cy="185" r="11"/>
+          <circle cx="369" cy="185" r="22"/><circle cx="369" cy="185" r="11"/>
+        </g>
+        <circle cx="94" cy="71" r="3" fill="#befaff"/>
+        <circle cx="411" cy="85" r="4" fill="#befaff"/>
+        <path d="M136 56v14m-7-7h14m250 14v14m-7-7h14" stroke="#cef5ff" stroke-opacity=".8"/>
+      </svg>
+    </section>
+
+    <div class="workspace-grid">
+      <section class="panel chat-panel" aria-labelledby="chat-title">
+        <header class="panel-header">
+          <span class="panel-icon"><svg><use href="#icon-spark"></use></svg></span>
+          <div class="panel-title">
+            <h2 id="chat-title">Consultor de locação</h2>
+            <p>Recomendações para o seu roteiro</p>
+          </div>
+          <button type="button" class="reset-button" id="reset">
+            <svg><use href="#icon-reset"></use></svg><span>Nova conversa</span>
+          </button>
+        </header>
+
+        <div class="chat-scroll" id="chat-scroll">
+          <div class="messages" id="messages" role="log" aria-label="Mensagens da conversa" aria-live="polite">
+            <div class="message agent">
+              <span class="avatar" aria-hidden="true"><svg><use href="#icon-spark"></use></svg></span>
+              <div>
+                <p class="message-label">CONSULTOR</p>
+                <div class="bubble">Olá. Posso recomendar um veículo e preparar uma proposta de locação. Informe o período da viagem e, se desejar, o número de passageiros, a bagagem e o seu orçamento.</div>
+              </div>
+            </div>
+          </div>
+          <div class="suggestions" id="suggestions">
+            <span>EXPERIMENTE UM CENÁRIO</span>
+            <div class="chips">
+              <button type="button" data-prompt="Vou viajar por 4 dias com a família, somos 4 pessoas e levaremos duas malas. O que recomenda?">Viagem em família <svg><use href="#icon-arrow"></use></svg></button>
+              <button type="button" data-prompt="Preciso de um automóvel econômico para 3 dias de compromissos na cidade.">Deslocamento a trabalho <svg><use href="#icon-arrow"></use></svg></button>
+              <button type="button" data-prompt="Gostaria de comparar opções automáticas para 2 diárias, com orçamento de até R$ 100 por dia.">Automático até R$ 100/dia <svg><use href="#icon-arrow"></use></svg></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="composer-area">
+          <p id="chat-error" class="notice" role="alert" hidden></p>
+          <form id="chat-form" class="composer">
+            <label class="sr-only" for="pergunta">Descreva a sua viagem</label>
+            <textarea id="pergunta" name="pergunta" rows="1" maxlength="1600" placeholder="Descreva a sua viagem ou informe o período..." required></textarea>
+            <button type="submit" class="send-button" id="send" aria-label="Enviar mensagem"><svg><use href="#icon-send"></use></svg></button>
+          </form>
+          <p class="composer-note">Simulação sem compromisso. Não informe documentos ou dados de pagamento.</p>
+        </div>
+      </section>
+
+      <aside class="panel catalog-panel" aria-labelledby="catalog-title">
+        <header class="panel-header">
+          <span class="panel-icon catalog-icon"><svg><use href="#icon-car"></use></svg></span>
+          <div class="panel-title">
+            <h2 id="catalog-title">Catálogo de veículos</h2>
+            <p>Tarifas fictícias por grupo</p>
+          </div>
+          <span id="catalog-count" class="catalog-count" hidden></span>
+        </header>
+        <div id="catalog" class="catalog-list" aria-live="polite"><p class="loading-catalog">Carregando grupos...</p></div>
+        <p class="catalog-note">Valores no pagamento antecipado. Modelos sujeitos ao grupo, ou similares.</p>
+      </aside>
+    </div>
+
+    <footer class="footer"><span>Locadora Inteligente · Demonstração</span><span>Propostas simuladas, sem disponibilidade ou reserva real.</span></footer>
+  </main>
+</body>
+</html>

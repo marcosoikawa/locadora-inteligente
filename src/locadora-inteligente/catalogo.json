@@ -1,0 +1,82 @@
+[
+  {
+    "grupo": "AM",
+    "categoria": "Hatch Compacto",
+    "modelos": ["Fiat Mobi", "Renault Kwid"],
+    "perfil": "Economia e facilidade para estacionar na cidade.",
+    "tipo": "hatch",
+    "automatico": false,
+    "antecipado": 5944,
+    "retirada": 6065
+  },
+  {
+    "grupo": "B",
+    "categoria": "Hatch Médio",
+    "modelos": ["Volkswagen Polo", "Chevrolet Onix"],
+    "perfil": "Versatilidade para deslocamentos urbanos e viagens curtas.",
+    "tipo": "hatch",
+    "automatico": false,
+    "antecipado": 7404,
+    "retirada": 7555
+  },
+  {
+    "grupo": "BS",
+    "categoria": "Sedan Médio",
+    "modelos": ["Chevrolet Onix Plus", "Hyundai HB20 Plus", "Fiat Cronos"],
+    "perfil": "Porta-malas de sedã para viagens com bagagem.",
+    "tipo": "sedan",
+    "automatico": false,
+    "antecipado": 9805,
+    "retirada": 10005
+  },
+  {
+    "grupo": "EA",
+    "categoria": "Hatch Médio Automático",
+    "modelos": ["Hyundai HB20", "Volkswagen Polo"],
+    "perfil": "Câmbio automático em um carro prático para o dia a dia.",
+    "tipo": "hatch",
+    "automatico": true,
+    "antecipado": 8556,
+    "retirada": 8730
+  },
+  {
+    "grupo": "CA",
+    "categoria": "Sedan Médio Automático",
+    "modelos": ["Fiat Cronos", "Chevrolet Onix Plus", "Hyundai HB20"],
+    "perfil": "Câmbio automático e porta-malas para viagens com bagagem.",
+    "tipo": "sedan",
+    "automatico": true,
+    "antecipado": 8552,
+    "retirada": 8726
+  },
+  {
+    "grupo": "SU",
+    "categoria": "SUV Compacto",
+    "modelos": ["Volkswagen Nivus", "Renault Duster", "Fiat Pulse"],
+    "perfil": "Posição de condução elevada em um formato compacto.",
+    "tipo": "suv",
+    "automatico": false,
+    "antecipado": 8758,
+    "retirada": 8937
+  },
+  {
+    "grupo": "SV",
+    "categoria": "SUV Médio",
+    "modelos": ["Volkswagen T-Cross", "Nissan Kicks", "Hyundai Creta"],
+    "perfil": "Espaço interno para roteiros em família ou com bagagem.",
+    "tipo": "suv",
+    "automatico": false,
+    "antecipado": 9739,
+    "retirada": 9938
+  },
+  {
+    "grupo": "SG",
+    "categoria": "SUV Luxo",
+    "modelos": ["Volkswagen Taos", "Jeep Compass"],
+    "perfil": "Opção premium para quem prioriza conforto.",
+    "tipo": "suv",
+    "automatico": false,
+    "antecipado": 23221,
+    "retirada": 23695
+  }
+]
